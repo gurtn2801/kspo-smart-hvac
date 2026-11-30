@@ -1,0 +1,43 @@
+building:
+  outdoor_air_resistance_k_per_w: 0.000002
+  mass_air_resistance_k_per_w: 0.000008
+  air_capacity_j_per_k: 450000000.0
+  mass_capacity_j_per_k: 18000000000.0
+  solar_effective_area_m2: 2500.0
+  solar_gain_coefficient: 0.25
+  solar_to_mass_fraction: 0.60
+
+occupancy:
+  people: 10000
+  sensible_heat_w_per_person: 90.0
+  entry_start_minutes_before_show: 120
+  exit_duration_minutes: 30
+
+hvac:
+  max_cooling_kw: 8000.0
+  max_heating_kw: 3500.0
+  cooling_cop: 3.2
+  heating_cop: 3.0
+  proportional_gain_kw_per_c: 2200.0
+
+comfort:
+  cooling_setpoint_c: 23.0
+  cooling_min_c: 22.0
+  cooling_max_c: 26.0
+  heating_setpoint_c: 21.0
+  heating_min_c: 19.0
+  heating_max_c: 23.0
+
+simulation:
+  step_minutes: 5
+  warmup_hours: 6
+  finish_minutes_after_show: 60
+  start_candidates_minutes_before_show: [0, 30, 60, 90, 120, 150, 180]
+
+reference_scenario:
+  date: "2025-07-27"
+  show_start: "19:00"
+  show_duration_minutes: 120
+  mode: cooling
+  initial_air_temperature_c: 29.0
+  initial_mass_temperature_c: 29.0
